@@ -1,0 +1,24 @@
+:root {
+  --bg-void: #040712;
+  --bg-deep: #070d1f;
+  --bg-surface: rgba(10, 17, 36, 0.56);
+  --border-glass: rgba(148, 226, 255, 0.16);
+  --border-glass-strong: rgba(34, 245, 208, 0.36);
+
+  --aurora-cyan: #22f5d0;
+  --aurora-sky: #38bdf8;
+  --aurora-violet: #a855f7;
+  --aurora-gold: #fbbf24;
+
+  --text-primary: #f8fafc;
+  --text-secondary: rgba(226, 232, 240, 0.78);
+  --text-muted: rgba(148, 163, 184, 0.72);
+
+  --font-display: 'Syne', 'Space Grotesk', 'Noto Sans SC', system-ui, sans-serif;
+  --font-serif: 'Noto Serif SC', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Space Grotesk', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-fluid: cubic-bezier(0.22, 1, 0.36, 1);
+}
