@@ -186,7 +186,7 @@ export const siteConfig: SiteConfig = {
         category: '3d',
         year: '2026',
         role: { zh: '架构与着色器设计', en: 'Architecture & Shaders' },
-        coverImage: '/images/work-aurora-engine.jpg',
+        coverImage: `${import.meta.env.BASE_URL}images/work-aurora-engine.jpg`,
         accentFrom: '#22f5d0',
         accentTo: '#38bdf8',
         summary: {
@@ -219,7 +219,7 @@ export const siteConfig: SiteConfig = {
         category: 'creative',
         year: '2026',
         role: { zh: '交互概念与前端实现', en: 'Interaction & Frontend' },
-        coverImage: '/images/work-wing-os.jpg',
+        coverImage: `${import.meta.env.BASE_URL}images/work-wing-os.jpg`,
         accentFrom: '#38bdf8',
         accentTo: '#a855f7',
         summary: {
@@ -252,7 +252,7 @@ export const siteConfig: SiteConfig = {
         category: 'creative',
         year: '2025',
         role: { zh: '声学算法与视觉联动', en: 'Audio DSP & Visuals' },
-        coverImage: '/images/work-echo-synth.jpg',
+        coverImage: `${import.meta.env.BASE_URL}images/work-echo-synth.jpg`,
         accentFrom: '#22f5d0',
         accentTo: '#fbbf24',
         summary: {
@@ -285,7 +285,7 @@ export const siteConfig: SiteConfig = {
         category: 'ai',
         year: '2026',
         role: { zh: '系统设计与全栈开发', en: 'Systems & Full-Stack' },
-        coverImage: '/images/work-horizon-ai.jpg',
+        coverImage: `${import.meta.env.BASE_URL}images/work-horizon-ai.jpg`,
         accentFrom: '#a855f7',
         accentTo: '#38bdf8',
         summary: {
@@ -318,7 +318,7 @@ export const siteConfig: SiteConfig = {
         category: '3d',
         year: '2025',
         role: { zh: '创意导演与空间叙事', en: 'Creative Direction' },
-        coverImage: '/images/work-solaris-chronicle.jpg',
+        coverImage: `${import.meta.env.BASE_URL}images/work-solaris-chronicle.jpg`,
         accentFrom: '#fbbf24',
         accentTo: '#22f5d0',
         summary: {
@@ -351,7 +351,7 @@ export const siteConfig: SiteConfig = {
         category: 'ai',
         year: '2026',
         role: { zh: '发起人与核心作者', en: 'Creator & Maintainer' },
-        coverImage: '/images/work-nomad-lab.jpg',
+        coverImage: `${import.meta.env.BASE_URL}images/work-nomad-lab.jpg`,
         accentFrom: '#38bdf8',
         accentTo: '#22f5d0',
         summary: {
